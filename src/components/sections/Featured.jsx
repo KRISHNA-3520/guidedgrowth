@@ -19,7 +19,7 @@ const featuredArticles = [
     image: 'https://static.wixstatic.com/media/ec32c5_36fcbacc71d14f3b8a01af533ad11441~mv2.png/v1/crop/x_0%2Cy_2025%2Cw_7500%2Ch_3188/fill/w_339%2Ch_142%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/2025%20white%20Logo.png',
     imageAlt: 'The Entrepreneurs of India logo',
     imageSize: { width: 120, height: 46 },
-    cardClassName: 'bg-[#242629]',
+    cardClassName: '!bg-[#242629]',
     url: 'https://www.timesofentrepreneurs.com/post/binita-darekar-from-corporate-hr-leadership-to-life-coaching-and-guided-growth',
   },
   {
