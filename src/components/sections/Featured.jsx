@@ -30,6 +30,14 @@ const featuredArticles = [
     imageSize: { width: 40, height: 40 },
     url: 'https://flipboard.com/@TheEntrepre3mu5/-binita-darekar-from-corporate-hr-leader/a-pWEiYd0WS8io3uOh7YlSDA%3Aa%3A4184755390-5691dd4ecc%2Fthepreneur.in',
   },
+  {
+    publication: 'Story Insider',
+    image: '/images/story-insider-logo.png',
+    imageAlt: 'Story Insider logo',
+    imageSize: { width: 160, height: 29 },
+    cardClassName: 'col-span-2 max-w-[calc(50%-0.5rem)] justify-self-center',
+    url: 'https://storyinsider.in/article/from-a-seven-figure-hr-salary-to-starting-from-zero-how-binita-darekar-built-guided-growth-with-binita',
+  },
 ]
 
 export default function Featured() {
