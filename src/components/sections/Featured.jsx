@@ -4,7 +4,7 @@ const featuredArticles = [
     image: 'https://static.wixstatic.com/media/ec32c5_5aa3474166074a85a96c9cff17268ad6~mv2.jpg/v1/fill/w_980%2Ch_374%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/TIMES%20OF%20ENTREPRENEURS%20DB_edited.jpg',
     imageAlt: 'Times of Entrepreneurs logo',
     imageSize: { width: 120, height: 46 },
-    url: 'https://www.timesofentrepreneurs.com/post/binita-darekar-from-corporate-hr-leadership-to-life-coaching-and-guided-growth',
+    url: '/images/TOE.png',
   },
   {
     publication: 'The Preneur',
@@ -60,15 +60,21 @@ export default function Featured() {
               aria-label={`Read Binita Darekar's feature in ${publication}`}
               className={`group flex min-h-32 w-full flex-col items-center justify-center rounded-xl border border-border/60 bg-card p-4 shadow-[0_24px_48px_-14px_rgba(24,28,22,0.34)] transition hover:border-accent/60 hover:shadow-[0_32px_68px_-16px_rgba(24,28,22,0.48)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${cardClassName}`}
             >
-              <span className="flex h-16 w-full items-center justify-center">
-                <img
-                  src={image}
-                  alt={imageAlt}
-                  loading="lazy"
-                  className="drop-shadow-[0_9px_14px_rgba(0,0,0,0.52)]"
-                  style={{ ...imageSize, objectFit: 'contain' }}
-                />
-              </span>
+              {image ? (
+                <span className="flex h-16 w-full items-center justify-center">
+                  <img
+                    src={image}
+                    alt={imageAlt}
+                    loading="lazy"
+                    className="drop-shadow-[0_9px_14px_rgba(0,0,0,0.52)]"
+                    style={{ ...imageSize, objectFit: 'contain' }}
+                  />
+                </span>
+              ) : (
+                <span className="flex h-16 w-full items-center justify-center text-center font-serif text-lg text-primary">
+                  {publication}
+                </span>
+              )}
               {label ? (
                 <span className="mt-2 flex h-5 items-center justify-center rounded-full bg-secondary/70 px-3 text-center text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
                   {label}
