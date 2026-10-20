@@ -40,6 +40,15 @@ const featuredArticles = [
     cardClassName: '!bg-[#242629]',
     url: 'https://www.timesofentrepreneurs.com/post/binita-darekar-from-corporate-hr-leadership-to-life-coaching-and-guided-growth',
   },
+  {
+    publication: 'Lokmat Times',
+    image: 'https://www.ridenrepair.com/static/media/lokmat_times.841fcb8b1cab5427935a.png',
+    imageAlt: 'Lokmat Times masthead logo',
+    imageSize: { width: 184, height: 52 },
+    imageFit: 'cover',
+    cardClassName: '!bg-[#7b1e1b] border-[#9f3934]',
+    url: 'https://www.lokmattimes.com/business/from-hr-leadership-to-growth-coaching-binita-darekars-journey-of-helping-professionals-find-clarity-and-self-trust/',
+  },
 ]
 
 export default function Featured() {
@@ -156,7 +165,7 @@ export default function Featured() {
             }}
             className="flex items-stretch gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-2xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
-          {featuredArticles.map(({ publication, label, image, imageAlt, imageSize, cardClassName = '', url }) => (
+          {featuredArticles.map(({ publication, label, image, imageAlt, imageSize, imageFit, cardClassName = '', url }) => (
             <a
               key={publication}
               href={url}
@@ -172,7 +181,7 @@ export default function Featured() {
                     alt={imageAlt}
                     loading="lazy"
                     className="drop-shadow-[0_9px_14px_rgba(0,0,0,0.52)]"
-                    style={{ ...imageSize, objectFit: 'contain' }}
+                    style={{ ...imageSize, objectFit: imageFit || 'contain' }}
                   />
                 </span>
               ) : (
