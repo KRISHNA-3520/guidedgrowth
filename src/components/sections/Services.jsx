@@ -10,7 +10,7 @@ const services = [
   },
   {
     title: '1:1 Growth Coaching',
-    body: 'A personalized coaching journey designed to strengthen self-trust, navigate uncertainty, and create meaningful progress in your personal and professional life.',
+    body: 'A personalized coaching journey designed to strengthen aligned growth, navigate uncertainty, and create meaningful progress in your personal and professional life.',
     cta: 'Book a Free Clarity Conversation',
     href: 'https://topmate.io/binita_rathod/1865836',
     icon: Compass,
@@ -19,7 +19,7 @@ const services = [
     title: 'Corporate Training & Speaking',
     body: 'Thought-provoking workshops, leadership conversations, and development programs that help individuals and teams build clarity, emotional awareness, resilience, and workplace effectiveness.',
     cta: 'Enquire Now',
-    href: 'mailto:guidedgrowthwithbinita@gmail.com',
+    href: 'mailto:connect@guidedgrowthwithbinita.in',
     icon: UsersRound,
   },
   {

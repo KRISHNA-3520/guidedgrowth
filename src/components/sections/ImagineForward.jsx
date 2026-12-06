@@ -38,7 +38,7 @@ export default function ImagineForward() {
             ))}
           </ul>
           <p className="mt-8 text-base md:text-[17px] text-foreground/75 leading-relaxed">
-            Through Guided Growth, you'll strengthen self-trust, gain clarity on what truly matters, and move forward with greater confidence in your life, career, and personal growth.
+            Through Guided Growth, you'll strengthen aligned growth, gain clarity on what truly matters, and move forward with greater confidence in your life, career, and personal growth.
           </p>
           <div className="mt-8 pl-5 border-l-2 border-accent/50">
             <p className="font-serif italic text-xl md:text-2xl text-primary leading-relaxed">

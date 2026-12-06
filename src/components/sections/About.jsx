@@ -18,7 +18,7 @@ export default function About() {
         <div className="relative mx-auto w-full max-w-md lg:max-w-none order-1 lg:order-2">
           <div className="absolute -inset-6 rounded-[2.5rem] opacity-50 blur-3xl" style={{ background: 'var(--gradient-stone)' }} aria-hidden="true" />
           <img
-            src="/images/binita-headshot.png"
+            src="/images/Image 2.png"
             alt="Binita Rathod — Founder, Coach, Speaker"
             width="1024"
             height="1280"
@@ -34,7 +34,7 @@ export default function About() {
             <p>The people who appeared most capable on the outside were often carrying the deepest uncertainty on the inside. They were successful, responsible, and dependable — yet many were quietly questioning themselves, overthinking decisions, and wondering why growth felt harder than it should.</p>
             <p className="font-serif italic text-primary text-lg">That realization changed the direction of my work.</p>
             <p>Most capable professionals don't need more information. They need clarity — space to slow down, reflect honestly, and reconnect with their own inner wisdom.</p>
-            <p>Guided Growth with Binita was created to help thoughtful professionals move through uncertainty with greater clarity, stronger self-trust, and the confidence to take aligned action in both life and career.</p>
+            <p>Guided Growth with Binita was created to help thoughtful professionals move through uncertainty with greater clarity, stronger aligned growth, and the confidence to take aligned action in both life and career.</p>
             <p className="font-serif italic text-foreground/85">Because meaningful growth isn't about becoming someone else. It's about becoming more fully yourself.</p>
             <button
               type="button"

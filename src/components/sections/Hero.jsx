@@ -21,10 +21,10 @@ export default function Hero() {
             <span className="block italic text-primary mt-1">Move Forward With Confidence.</span>
           </h1>
           <p className="mt-8 text-base md:text-[17px] text-foreground/75 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            I help working professionals move from overthinking and confusion towards clarity, self-trust and meaningful action.
+            I help working professionals move from overthinking and confusion towards clarity, aligned growth and meaningful action.
           </p>
           <p className="mt-4 text-base md:text-[17px] text-foreground/75 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            Gain the clarity to make confident decisions, strengthen self-trust, and create growth that feels aligned to who you are becoming.
+            Gain the clarity to make confident decisions, strengthen aligned growth, and create growth that feels aligned to who you are becoming.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center lg:items-start gap-5 justify-center lg:justify-start">
             <a
@@ -45,7 +45,7 @@ export default function Hero() {
           <div className="relative">
             <div className="absolute -inset-2 rounded-[2rem] border border-accent/40" aria-hidden="true" />
             <img
-              src="/images/binita-desk.png"
+              src="/images/Image 1.png"
               alt="Binita Rathod — Growth Coach for Professionals"
               width="1024"
               height="1280"

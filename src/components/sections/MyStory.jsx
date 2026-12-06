@@ -16,7 +16,7 @@ export default function MyStory({ isModal = false }) {
           <div className="relative mx-auto w-full max-w-sm lg:max-w-none lg:sticky lg:top-28">
             <div className="absolute -inset-2 rounded-[2rem] border border-accent/40" aria-hidden="true" />
             <img
-              src="/images/binita-headshot.png"
+              src="/images/Image 2.png"
               alt="Binita Rathod, Growth Coach and Certified NLP Practitioner"
               loading="lazy"
               className="relative rounded-[1.75rem] shadow-[var(--shadow-portrait)] object-cover object-top aspect-[4/5] w-full"

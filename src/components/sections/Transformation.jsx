@@ -10,7 +10,7 @@ const before = [
 
 const after = [
   'Clearer thinking',
-  'Stronger self-trust',
+  'Stronger aligned growth',
   'Confident decision-making',
   'Greater emotional awareness',
   'Aligned action',

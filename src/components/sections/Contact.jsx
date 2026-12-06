@@ -1,7 +1,7 @@
 import { Instagram, Linkedin, Mail, MessageCircle } from 'lucide-react'
 
 const contacts = [
-  { icon: Mail, label: 'Email', value: 'guidedgrowthwithbinita@gmail.com', href: 'mailto:guidedgrowthwithbinita@gmail.com' },
+  { icon: Mail, label: 'Email', value: 'connect@guidedgrowthwithbinita.in', href: 'mailto:connect@guidedgrowthwithbinita.in' },
   { icon: MessageCircle, label: 'WhatsApp', value: '+91 95297 03353', href: 'https://wa.me/919529703353' },
   { icon: Instagram, label: 'Instagram', value: '@guidedgrowthwithbinita', href: 'https://instagram.com/guidedgrowthwithbinita' },
   { icon: Linkedin, label: 'LinkedIn', value: 'Binita Rathod', href: 'https://www.linkedin.com/in/binitarathod/' },
